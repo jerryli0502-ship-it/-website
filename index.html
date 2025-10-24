@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>＄光 - 点亮孩子们的未来</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 背景装饰元素 -->
+    <div class="background-decorations">
+        <div class="star star-1">⭐</div>
+        <div class="star star-2">✨</div>
+        <div class="star star-3">🌟</div>
+        <div class="light-bulb light-1">💡</div>
+        <div class="light-bulb light-2">🔆</div>
+        <div class="sun">☀️</div>
+        <div class="rainbow">🌈</div>
+    </div>
+
+    <!-- 主要内容区域 -->
+    <div class="container">
+        <!-- 顶部横幅 -->
+        <div class="top-banner">
+            <div class="banner-content">
+                <!-- 左侧：活动信息 -->
+                <div class="banner-left">
+                    <h1 class="main-title">＄光</h1>
+                    <div class="token-ca">0x0eae1b44365e30374462bc071d89fa5e01eb4444</div>
+                    <div class="subtitle">✨ 点亮孩子们的未来 ✨</div>
+                    <p class="mission">通过故事征集活动，为儿童教育注入更多<span class="highlight-light">光</span>的力量</p>
+                    <p class="community">由社区发起，为社区服务 - 真正的公益之光</p>
+                    
+                    <div class="activity-timeline">
+                        <h3>📅 活动时间安排</h3>
+                        <div class="timeline-item">
+                            <strong>giggle的<span class="highlight-light">光</span>主题故事征集活动持续一个月（Oct.20-Nov.20）</strong>
+                        </div>
+                        <div class="timeline-item">
+                            <strong>Nov.3-Nov.7公布第一波大奖</strong> <span class="arrow">←</span>
+                        </div>
+                        <div class="timeline-item">
+                            <strong>Nov.24-Nov.28公布第二波大奖</strong> <span class="arrow">←</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 右侧：图片和说明 -->
+                <div class="banner-right">
+                    <div class="cz-image">
+                        <img src="7.jpg" alt="CZ相关图片" class="cz-photo">
+                    </div>
+                    <div class="cz-description">
+                        <p><strong>Giggle是<span class="highlight-cz">cz亲儿子</span></strong></p>
+                        <p>活动开始这几天giggle的帖子全是关于这个活动的，估计11月会<span class="highlight-cz">全心全意搞这件事</span></p>
+                        <p><span class="highlight-cz">cz极大概率会再次提及</span>，甚至以最近喜欢起名（高手）和share story的风格很有可能也share一个自己的光的story，拿一个特别奖</p>
+                        <p>而该代币是<span class="highlight-cz">此活动相关唯一</span>跑出来的代币（ATH 1.5m），且叙事宏大，有<span class="highlight-cz">长期ip</span>的潜力</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 图片展示区域 -->
+        <div class="images-section">
+            <h2 class="section-title">cz和何一喜欢<span class="highlight-light">光</span>这个意象</h2>
+            <div class="images-container">
+                <div class="image-wrapper">
+                    <img src="1.JPG" alt="CZ相关图片" class="main-image image-1">
+                </div>
+                <div class="image-wrapper">
+                    <img src="9.JPG" alt="何一相关图片" class="main-image image-2">
+                </div>
+            </div>
+        </div>
+
+        <!-- 底部：代币推广和社交媒体 -->
+        <div class="bottom-section">
+            <div class="token-promotion">
+                <h3>💎 光代币 (LIGHT)</h3>
+                <p>支持儿童教育，点亮未来之路</p>
+                
+                <div class="contract-info">
+                    <div class="contract-label">📜 合约地址</div>
+                    <div class="contract-address">
+                        <span id="contract-address">0x0eae1b44365e30374462bc071d89fa5e01eb4444</span>
+                        <button onclick="copyContract()" class="copy-btn">📋</button>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <button class="social-btn twitter">🐦 关注我们</button>
+                    <button class="social-btn telegram">📱 加入群组</button>
+                    <button class="social-btn wechat">💬 微信交流</button>
+                </div>
+            </div>
+
+            <div class="footer-message">
+                <p>❤️ 感谢您支持儿童教育事业！每一个故事都是<span class="highlight-light">光</span>的种子 ❤️</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function copyContract() {
+            const contractAddress = document.getElementById('contract-address').textContent;
+            navigator.clipboard.writeText(contractAddress).then(() => {
+                alert('合约地址已复制到剪贴板！');
+            });
+        }
+    </script>
+</body>
+</html>
